@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [リモートワークをすると1日あたり「21分」の運動時間を失うという研究結果](https://gigazine.net/news/20261128-remote-work-costs-21-minutes-exercise/)
-- [AppleのiPhoneは中国最大のネット通販セールイベントで最も売れたスマホ10機種のうち6機種を占める](https://gigazine.net/news/20261128-china-double-11-iphone-domination/)
-- [人類は350年前にどうやって「光にも速さがある」と気づいたのか？](https://gigazine.net/news/20261128-light-speed-discovered-350-years-ago/)
-- [AI音声による虚偽通報が深刻化](https://gigazine.net/news/20261128-fake-911-call-ai/)
-- [シンプルな構文で美しい図を自動生成する「D2」が進化、非営利化で独自レイアウトエンジンもオープンソース化](https://gigazine.net/news/20261127-d2/)
-- [ゴミ捨て場で大量のアポピスの儀式の痕跡が見つかり古代エジプトでは呪いの儀式が広く行われていたことが明らかに](https://gigazine.net/news/20261127-curse-ritual-widespread-ancient-egypt/)
+- [無料でターミナルでもデスクトップでも動くRust製の音楽プレイヤー「spotatui」、YouTubeやローカル音源・ネットラジオを1つの再生キューに統合できSpotifyにも対応](https://gigazine.net/news/20261129-spotatui/)
+- [日本人の身長は約1500年間にわたって低下し続けていたことが判明](https://gigazine.net/news/20261129-japanese-height-history/)
+- [化学者が消えるタトゥーを考案](https://gigazine.net/news/20261129-invisivle-tatoo-inks/)
+- [正しい情報ほど煽りタイトルは逆効果で信頼性を失ってしまうという研究結果](https://gigazine.net/news/20261128-clickbait-paradox/)
+- [『機動戦士ガンダムSEED FREEDOM ZERO』本予告映像公開、主題歌は西川貴教 with t.komuro＆EDはSee-Saw](https://gigazine.net/news/20261128-gundam-seed-freedom-zero-trailer/)
+- [組み立て済みPCをパーツごとに価格表示しおトクかどうか自動判定してくれるサイト「PC Deal Check」](https://gigazine.net/news/20261128-pc-deal-check/)
 <!-- GIGAZINE-NEWS-END -->
