@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [無料でターミナルでもデスクトップでも動くRust製の音楽プレイヤー「spotatui」、YouTubeやローカル音源・ネットラジオを1つの再生キューに統合できSpotifyにも対応](https://gigazine.net/news/20261129-spotatui/)
-- [日本人の身長は約1500年間にわたって低下し続けていたことが判明](https://gigazine.net/news/20261129-japanese-height-history/)
-- [化学者が消えるタトゥーを考案](https://gigazine.net/news/20261129-invisivle-tatoo-inks/)
-- [正しい情報ほど煽りタイトルは逆効果で信頼性を失ってしまうという研究結果](https://gigazine.net/news/20261128-clickbait-paradox/)
-- [『機動戦士ガンダムSEED FREEDOM ZERO』本予告映像公開、主題歌は西川貴教 with t.komuro＆EDはSee-Saw](https://gigazine.net/news/20261128-gundam-seed-freedom-zero-trailer/)
-- [組み立て済みPCをパーツごとに価格表示しおトクかどうか自動判定してくれるサイト「PC Deal Check」](https://gigazine.net/news/20261128-pc-deal-check/)
+- [「掃除」は人の心を落ち着けメンタルヘルスを改善する役に立つのか？](https://gigazine.net/news/20261130-cleaning-help-calm-mind-mental-health/)
+- [写真も名画もAIアートも紙のような質感で飾れるコードレス電子ペーパー額縁「SwitchBot AIアートキャンバス2」で生活を彩ってみた](https://gigazine.net/news/20261130-switchbot-ai-art-canvas-2/)
+- [OpenAIの内部文書によるとChatGPTのチャットの約15％は人生相談、そのうち約50％は「人間関係の悩み」に関するもの](https://gigazine.net/news/20261130-ai-chatbot-life-consultation/)
+- [AIに「別のAIを訓練するためのコードだ」と伝えるだけでより熱心に作業することが判明、ただし品質は向上せず](https://gigazine.net/news/20261130-task-framing-change-ai-works/)
+- [老舗MMORPGの「RuneScape」がハッキングされ数百万件の個人情報が流出、開発元はパスワードの更新を呼びかけ](https://gigazine.net/news/20261130-runescape-hacked/)
+- [日本語の「うん」「ええ」などの相づちも正しく文字起こしできるAIをDeNAが無償公開、既存の文字起こしAIに追加学習を施したモデル](https://gigazine.net/news/20261130-dena-ai-asr/)
 <!-- GIGAZINE-NEWS-END -->
