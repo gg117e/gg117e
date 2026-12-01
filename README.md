@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [「掃除」は人の心を落ち着けメンタルヘルスを改善する役に立つのか？](https://gigazine.net/news/20261130-cleaning-help-calm-mind-mental-health/)
-- [写真も名画もAIアートも紙のような質感で飾れるコードレス電子ペーパー額縁「SwitchBot AIアートキャンバス2」で生活を彩ってみた](https://gigazine.net/news/20261130-switchbot-ai-art-canvas-2/)
-- [OpenAIの内部文書によるとChatGPTのチャットの約15％は人生相談、そのうち約50％は「人間関係の悩み」に関するもの](https://gigazine.net/news/20261130-ai-chatbot-life-consultation/)
-- [AIに「別のAIを訓練するためのコードだ」と伝えるだけでより熱心に作業することが判明、ただし品質は向上せず](https://gigazine.net/news/20261130-task-framing-change-ai-works/)
-- [老舗MMORPGの「RuneScape」がハッキングされ数百万件の個人情報が流出、開発元はパスワードの更新を呼びかけ](https://gigazine.net/news/20261130-runescape-hacked/)
-- [日本語の「うん」「ええ」などの相づちも正しく文字起こしできるAIをDeNAが無償公開、既存の文字起こしAIに追加学習を施したモデル](https://gigazine.net/news/20261130-dena-ai-asr/)
+- [脳にインプラントを埋め込んだハトを「遠隔操作できるカメラ付きドローン」として活用する航空撮影サービスがロシアで始まる](https://gigazine.net/news/20261201-brain-implanted-pigeons/)
+- [Steamが新作ゲーム＆新規開発者の増加で2027年2月のSteam Nextフェスを中止、AIの普及による影響という指摘も](https://gigazine.net/news/20261201-steam-next-fest-canceled-ai-slop/)
+- [「Gemini 4 Neon」が好調なGoogleがAIモデルへの支出額でAnthropicを抜きOpenRouterで首位に](https://gigazine.net/news/20261201-google-overtook-anthropic/)
+- [各種AIに作らせた3Dゲームを実際にプレイして比較できる「AA-3D Explorer」、最先端モデルの能力がよく分かりローカルモデルも健闘](https://gigazine.net/news/20261201-aa-3d-explorer/)
+- [2026年12月1日のヘッドラインニュース](https://gigazine.net/news/20261201-headline/)
+- [GoogleのEmbeddingGemma 2より高性能な埋め込みモデル「Clipstral」が登場、テキスト・画像・動画を処理可能で検索システムなどに有用](https://gigazine.net/news/20261201-clipstral-mistral-multimodal-embed/)
 <!-- GIGAZINE-NEWS-END -->
