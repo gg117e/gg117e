@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [脳にインプラントを埋め込んだハトを「遠隔操作できるカメラ付きドローン」として活用する航空撮影サービスがロシアで始まる](https://gigazine.net/news/20261201-brain-implanted-pigeons/)
-- [Steamが新作ゲーム＆新規開発者の増加で2027年2月のSteam Nextフェスを中止、AIの普及による影響という指摘も](https://gigazine.net/news/20261201-steam-next-fest-canceled-ai-slop/)
-- [「Gemini 4 Neon」が好調なGoogleがAIモデルへの支出額でAnthropicを抜きOpenRouterで首位に](https://gigazine.net/news/20261201-google-overtook-anthropic/)
-- [各種AIに作らせた3Dゲームを実際にプレイして比較できる「AA-3D Explorer」、最先端モデルの能力がよく分かりローカルモデルも健闘](https://gigazine.net/news/20261201-aa-3d-explorer/)
-- [2026年12月1日のヘッドラインニュース](https://gigazine.net/news/20261201-headline/)
-- [GoogleのEmbeddingGemma 2より高性能な埋め込みモデル「Clipstral」が登場、テキスト・画像・動画を処理可能で検索システムなどに有用](https://gigazine.net/news/20261201-clipstral-mistral-multimodal-embed/)
+- [高性能GPUを搭載したPC1台で複数人がローカルAIを使えるように「Open WebUI」を設定してみた](https://gigazine.net/news/20261202-open-webui-multi-user/)
+- [いちいちスマホのアプリを表示する手間が消え超ラクラクになるスマートリモコン「SwitchBot ハブ4」で手元の家電を音声操作してみたよレビュー](https://gigazine.net/news/20261202-switchbot-hub4/)
+- [X・YouTube・Instagram・TikTok・Bluesky・Discordなどへの予約投稿・自動再投稿・コメントとDMの集中管理ができる「OpenPost」、GitHubのリリースやRSSから自動投稿するワークフロー機能や画像・動画エディターも搭載](https://gigazine.net/news/20261202-openpost/)
+- [大規模言語モデルにコードを書かせて生成する画像は専用の画像生成AIが作る画像より有用だとの指摘](https://gigazine.net/news/20261202-code-driven-ai-illustrations/)
+- [アカウント登録不要＆無料で使える二要素認証アプリ「Ente Auth」iOS版を使ってみた、Face IDによるロックや自動暗号化バックアップにも対応](https://gigazine.net/news/20261202-ente-auth-ios/)
+- [「ボーダーランズ3」に組み込まれた医学研究支援ミニゲームで炎症性腸疾患に関連する細菌を特定することに成功](https://gigazine.net/news/20261202-borderlands-science-link-bacteria/)
 <!-- GIGAZINE-NEWS-END -->
