@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [高性能GPUを搭載したPC1台で複数人がローカルAIを使えるように「Open WebUI」を設定してみた](https://gigazine.net/news/20261202-open-webui-multi-user/)
-- [いちいちスマホのアプリを表示する手間が消え超ラクラクになるスマートリモコン「SwitchBot ハブ4」で手元の家電を音声操作してみたよレビュー](https://gigazine.net/news/20261202-switchbot-hub4/)
-- [X・YouTube・Instagram・TikTok・Bluesky・Discordなどへの予約投稿・自動再投稿・コメントとDMの集中管理ができる「OpenPost」、GitHubのリリースやRSSから自動投稿するワークフロー機能や画像・動画エディターも搭載](https://gigazine.net/news/20261202-openpost/)
-- [大規模言語モデルにコードを書かせて生成する画像は専用の画像生成AIが作る画像より有用だとの指摘](https://gigazine.net/news/20261202-code-driven-ai-illustrations/)
-- [アカウント登録不要＆無料で使える二要素認証アプリ「Ente Auth」iOS版を使ってみた、Face IDによるロックや自動暗号化バックアップにも対応](https://gigazine.net/news/20261202-ente-auth-ios/)
-- [「ボーダーランズ3」に組み込まれた医学研究支援ミニゲームで炎症性腸疾患に関連する細菌を特定することに成功](https://gigazine.net/news/20261202-borderlands-science-link-bacteria/)
+- [WireGuardがAIによる暗号解読の進展に対応しポスト量子暗号や「WireGuard v2」について公表](https://gigazine.net/news/20261204-post-quantum-wireguard-v2/)
+- [【今なら15％オフ】レスポンスが爆速になった「SwitchBot ロックUltra Max」と顔やQRコードで認証でき双方向通話やリアルタイム映像確認もできる「SwitchBot 顔認証ドアベル」レビュー](https://gigazine.net/news/20261203-switchbot-lock-ultra-max-vision-doorbell/)
+- [Windows 11の不要処理を削減してゲームや作業向けに軽量化できるオープンソースプロジェクト「AtlasOS」](https://gigazine.net/news/20261203-atlasos/)
+- [はがそうとすると木材の方が先に壊れるほど強力な木工用接着剤が開発される](https://gigazine.net/news/20261203-papermaking-byproduct-combined-cellulose/)
+- [AIエージェントの利用コストを最大約92％削減できた4つの方法についてOpenRouterが実測データを公開](https://gigazine.net/news/20261203-how-to-reduce-token-usage/)
+- [まだほとんど知られていない海王星内部の異常な気候や性質とは？](https://gigazine.net/news/20261203-wrong-neptune/)
 <!-- GIGAZINE-NEWS-END -->
