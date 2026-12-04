@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [WireGuardがAIによる暗号解読の進展に対応しポスト量子暗号や「WireGuard v2」について公表](https://gigazine.net/news/20261204-post-quantum-wireguard-v2/)
-- [【今なら15％オフ】レスポンスが爆速になった「SwitchBot ロックUltra Max」と顔やQRコードで認証でき双方向通話やリアルタイム映像確認もできる「SwitchBot 顔認証ドアベル」レビュー](https://gigazine.net/news/20261203-switchbot-lock-ultra-max-vision-doorbell/)
-- [Windows 11の不要処理を削減してゲームや作業向けに軽量化できるオープンソースプロジェクト「AtlasOS」](https://gigazine.net/news/20261203-atlasos/)
-- [はがそうとすると木材の方が先に壊れるほど強力な木工用接着剤が開発される](https://gigazine.net/news/20261203-papermaking-byproduct-combined-cellulose/)
-- [AIエージェントの利用コストを最大約92％削減できた4つの方法についてOpenRouterが実測データを公開](https://gigazine.net/news/20261203-how-to-reduce-token-usage/)
-- [まだほとんど知られていない海王星内部の異常な気候や性質とは？](https://gigazine.net/news/20261203-wrong-neptune/)
+- [海賊版アニメサイト運営者に最長10年の実刑判決、ただしメインは海賊行為ではなく広告収入の資金洗浄](https://gigazine.net/news/20261204-hianime-jailed/)
+- [自動で勝手に掃除してくれる小型万能ロボット掃除機「SwitchBot お掃除ロボットS30」レビュー、ゴミ収集だけでなく水拭きモップの給排水まで全自動OK](https://gigazine.net/news/20261204-switchbot-s30/)
+- [OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気](https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/)
+- [オープンウェイトのAIモデルは最先端の非公開モデルからどれぐらい遅れているのか？](https://gigazine.net/news/20261204-open-weight-model-score/)
+- [2026年12月4日のヘッドラインニュース](https://gigazine.net/news/20261204-headline/)
+- [『VIVANT』とコラボしたCoCo壱番屋の「トムヤムクンスープカレー」レトルト版はタイ料理らしさ満点で癖になる味わい](https://gigazine.net/news/20261204-coco-ichibanya-vivant-tomyamkung/)
 <!-- GIGAZINE-NEWS-END -->
