@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [海賊版アニメサイト運営者に最長10年の実刑判決、ただしメインは海賊行為ではなく広告収入の資金洗浄](https://gigazine.net/news/20261204-hianime-jailed/)
-- [自動で勝手に掃除してくれる小型万能ロボット掃除機「SwitchBot お掃除ロボットS30」レビュー、ゴミ収集だけでなく水拭きモップの給排水まで全自動OK](https://gigazine.net/news/20261204-switchbot-s30/)
-- [OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気](https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/)
-- [オープンウェイトのAIモデルは最先端の非公開モデルからどれぐらい遅れているのか？](https://gigazine.net/news/20261204-open-weight-model-score/)
-- [2026年12月4日のヘッドラインニュース](https://gigazine.net/news/20261204-headline/)
-- [『VIVANT』とコラボしたCoCo壱番屋の「トムヤムクンスープカレー」レトルト版はタイ料理らしさ満点で癖になる味わい](https://gigazine.net/news/20261204-coco-ichibanya-vivant-tomyamkung/)
+- [「ダーリン」と呼びかけてPC画面上から元気をくれるDesktop Mateの新DLC「OИE」を使ってみた](https://gigazine.net/news/20261205-desktop-mate-one/)
+- [AmazonがKindleやGoodreadsなど複数部門で人員削減を実施、「Goodreadsの全エンジニアが解雇された」とのウワサは否定](https://gigazine.net/news/20261205-amazon-lay-off-goodreads/)
+- [「幽霊学生」を入学させて奨学金を受け取る詐欺が発生](https://gigazine.net/news/20261205-ghost-student-scheme/)
+- [Windowsの余計な機能やOneDrive・Copilotなどを選んで削除できる「Winhance」、別PCにも簡単に繰り返し適用可能で初期設定の手間を減らせる](https://gigazine.net/news/20261204-winhance/)
+- [複数人で使うローカルAIの「Open WebUI」で多要素認証やユーザーごとの権限管理を設定＆ウェブ検索機能を有効化してみた](https://gigazine.net/news/20261204-open-webui-security-authentication/)
+- [ハッキングAIエージェントをハッキングし返すハニーポット「ArtexPot」](https://gigazine.net/news/20261204-artexpot-honeypots/)
 <!-- GIGAZINE-NEWS-END -->
