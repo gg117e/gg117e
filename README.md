@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [「ダーリン」と呼びかけてPC画面上から元気をくれるDesktop Mateの新DLC「OИE」を使ってみた](https://gigazine.net/news/20261205-desktop-mate-one/)
-- [AmazonがKindleやGoodreadsなど複数部門で人員削減を実施、「Goodreadsの全エンジニアが解雇された」とのウワサは否定](https://gigazine.net/news/20261205-amazon-lay-off-goodreads/)
-- [「幽霊学生」を入学させて奨学金を受け取る詐欺が発生](https://gigazine.net/news/20261205-ghost-student-scheme/)
-- [Windowsの余計な機能やOneDrive・Copilotなどを選んで削除できる「Winhance」、別PCにも簡単に繰り返し適用可能で初期設定の手間を減らせる](https://gigazine.net/news/20261204-winhance/)
-- [複数人で使うローカルAIの「Open WebUI」で多要素認証やユーザーごとの権限管理を設定＆ウェブ検索機能を有効化してみた](https://gigazine.net/news/20261204-open-webui-security-authentication/)
-- [ハッキングAIエージェントをハッキングし返すハニーポット「ArtexPot」](https://gigazine.net/news/20261204-artexpot-honeypots/)
+- [病院がPCの起動やログインに費やされた職員の未払賃金約1.5億円を補償](https://gigazine.net/news/20261206-mayo-clinic-pay-unpaid/)
+- [YouTubeの煽りすぎのタイトルとサムネイル画像を自動的に置き換えるブラウザ拡張機能「DeArrow」](https://gigazine.net/news/20261206-dearrow/)
+- [Pornhubが『GTA6』発売1時間後にアメリカからのアクセスが激減したことを明らかに](https://gigazine.net/news/20261206-gta-6-pornhub-traffic/)
+- [eBayがAIチャットボット搭載おもちゃの販売を禁止すると発表](https://gigazine.net/news/20261206-ebay-removes-ai-chatbot-toys/)
+- [その人の「歩き方」から肝臓や睡眠などの健康状態に関する手がかりが得られる可能性](https://gigazine.net/news/20261206-walk-reveal-liver-sleep-health/)
+- [AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し](https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/)
 <!-- GIGAZINE-NEWS-END -->
