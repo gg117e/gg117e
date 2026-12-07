@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [病院がPCの起動やログインに費やされた職員の未払賃金約1.5億円を補償](https://gigazine.net/news/20261206-mayo-clinic-pay-unpaid/)
-- [YouTubeの煽りすぎのタイトルとサムネイル画像を自動的に置き換えるブラウザ拡張機能「DeArrow」](https://gigazine.net/news/20261206-dearrow/)
-- [Pornhubが『GTA6』発売1時間後にアメリカからのアクセスが激減したことを明らかに](https://gigazine.net/news/20261206-gta-6-pornhub-traffic/)
-- [eBayがAIチャットボット搭載おもちゃの販売を禁止すると発表](https://gigazine.net/news/20261206-ebay-removes-ai-chatbot-toys/)
-- [その人の「歩き方」から肝臓や睡眠などの健康状態に関する手がかりが得られる可能性](https://gigazine.net/news/20261206-walk-reveal-liver-sleep-health/)
-- [AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し](https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/)
+- [AIモデル検閲解除ツール「Heretic」の開発は今後も続く](https://gigazine.net/news/20261207-heretic-continue/)
+- [広告ブロッカーと連携しiPhone・Androidのセキュリティ確保が誰でも簡単にできる「AdGuard VPN」使い方レビュー、ブラウザだけでなくアプリの広告も削除可能](https://gigazine.net/news/20261207-adguard-vpn/)
+- [AppleがAIエージェント向けのApp Storeを検討中との報道](https://gigazine.net/news/20261207-apple-build-app-store-ai-agents/)
+- [NSAがGoogle・OpenAI・Anthropicに暗号化の研究を一時停止するよう要請、政府発行のセキュリティクリアランスの義務付けを検討中](https://gigazine.net/news/20261207-nsa-ai-cryptography/)
+- [日本のデータセンターに約3兆円を投資するとオーストラリアのAirTrunkが発表、東京・大阪をはじめ各地に約900MWの容量を確保](https://gigazine.net/news/20261207-airtrunk-invest-3t-yen-japan/)
+- [カスタマーサポートで人間の担当者に原則15分以内につなぐことを求める法律がカリフォルニア州で2027年から施行へ](https://gigazine.net/news/20261207-california-right-to-human-customer-service/)
 <!-- GIGAZINE-NEWS-END -->
