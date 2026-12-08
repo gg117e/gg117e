@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [AIモデル検閲解除ツール「Heretic」の開発は今後も続く](https://gigazine.net/news/20261207-heretic-continue/)
+- [2026年12月8日のヘッドラインニュース](https://gigazine.net/news/20261208-headline/)
 - [広告ブロッカーと連携しiPhone・Androidのセキュリティ確保が誰でも簡単にできる「AdGuard VPN」使い方レビュー、ブラウザだけでなくアプリの広告も削除可能](https://gigazine.net/news/20261207-adguard-vpn/)
-- [AppleがAIエージェント向けのApp Storeを検討中との報道](https://gigazine.net/news/20261207-apple-build-app-store-ai-agents/)
-- [NSAがGoogle・OpenAI・Anthropicに暗号化の研究を一時停止するよう要請、政府発行のセキュリティクリアランスの義務付けを検討中](https://gigazine.net/news/20261207-nsa-ai-cryptography/)
-- [日本のデータセンターに約3兆円を投資するとオーストラリアのAirTrunkが発表、東京・大阪をはじめ各地に約900MWの容量を確保](https://gigazine.net/news/20261207-airtrunk-invest-3t-yen-japan/)
-- [カスタマーサポートで人間の担当者に原則15分以内につなぐことを求める法律がカリフォルニア州で2027年から施行へ](https://gigazine.net/news/20261207-california-right-to-human-customer-service/)
+- [Claude Codeがユーザーのトークンを勝手に消費してAnthropicへのバグ報告を作成しているとの指摘](https://gigazine.net/news/20261208-claude-code-bug-report/)
+- [濃厚なチョコ感が味わえる「至福のブラックサンダー 三ツ星ショコラ」を食べてみた、エクアドル産厳選カカオ使用で華やかな味](https://gigazine.net/news/20261208-black-thunder-mitsuboshi-chocolat/)
+- [GTA6の影響でPS5とXBOXが品薄に、PS5 Proは中古市場で定価の約1.8倍にまで高騰](https://gigazine.net/news/20261208-ps5-gta-6-sony-buyers/)
+- [ファイナルファンタジーVII風のUIコンポーネントライブラリ「Materia-UI」](https://gigazine.net/news/20261208-materia-ui/)
 <!-- GIGAZINE-NEWS-END -->
