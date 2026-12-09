@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [2026年12月8日のヘッドラインニュース](https://gigazine.net/news/20261208-headline/)
-- [広告ブロッカーと連携しiPhone・Androidのセキュリティ確保が誰でも簡単にできる「AdGuard VPN」使い方レビュー、ブラウザだけでなくアプリの広告も削除可能](https://gigazine.net/news/20261207-adguard-vpn/)
-- [Claude Codeがユーザーのトークンを勝手に消費してAnthropicへのバグ報告を作成しているとの指摘](https://gigazine.net/news/20261208-claude-code-bug-report/)
-- [濃厚なチョコ感が味わえる「至福のブラックサンダー 三ツ星ショコラ」を食べてみた、エクアドル産厳選カカオ使用で華やかな味](https://gigazine.net/news/20261208-black-thunder-mitsuboshi-chocolat/)
-- [GTA6の影響でPS5とXBOXが品薄に、PS5 Proは中古市場で定価の約1.8倍にまで高騰](https://gigazine.net/news/20261208-ps5-gta-6-sony-buyers/)
-- [ファイナルファンタジーVII風のUIコンポーネントライブラリ「Materia-UI」](https://gigazine.net/news/20261208-materia-ui/)
+- [Linuxに管理者権限なしでTCPポートを乗っ取れる脆弱性が発見される、約9年間にわたって存在](https://gigazine.net/news/20261209-linux-tcp-port-hijack/)
+- [ビットコイン開発者らがポスト量子アップグレードの詳細を発表、新たなSHRINCS署名方式と従来型の強化版であるP-521楕円曲線のハイブリッド方式](https://gigazine.net/news/20261209-bitcoin-cryptography/)
+- [画像生成AI「Nano Banana 3／2.1」のどちらの画像が好きかを投票する「Nano Banana image vote」](https://gigazine.net/news/20261209-nano-banana-image-vote/)
+- [CIAがアメリカの主要AI企業に一部の極秘情報を共有しているとの報道](https://gigazine.net/news/20261209-cia-share-ai-company/)
+- [「Firefox 162」正式版リリース、URLコピー時に追跡用パラメーターを自動削除＆サービス終了間近の「Arc」からの移行に対応](https://gigazine.net/news/20261209-firefox-162/)
+- [音楽動画配信プラットフォームのVevoが2027年でサービスを終了すると発表](https://gigazine.net/news/20261209-vevo-shut-down/)
 <!-- GIGAZINE-NEWS-END -->
