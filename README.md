@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [Linuxに管理者権限なしでTCPポートを乗っ取れる脆弱性が発見される、約9年間にわたって存在](https://gigazine.net/news/20261209-linux-tcp-port-hijack/)
-- [ビットコイン開発者らがポスト量子アップグレードの詳細を発表、新たなSHRINCS署名方式と従来型の強化版であるP-521楕円曲線のハイブリッド方式](https://gigazine.net/news/20261209-bitcoin-cryptography/)
-- [画像生成AI「Nano Banana 3／2.1」のどちらの画像が好きかを投票する「Nano Banana image vote」](https://gigazine.net/news/20261209-nano-banana-image-vote/)
-- [CIAがアメリカの主要AI企業に一部の極秘情報を共有しているとの報道](https://gigazine.net/news/20261209-cia-share-ai-company/)
-- [「Firefox 162」正式版リリース、URLコピー時に追跡用パラメーターを自動削除＆サービス終了間近の「Arc」からの移行に対応](https://gigazine.net/news/20261209-firefox-162/)
-- [音楽動画配信プラットフォームのVevoが2027年でサービスを終了すると発表](https://gigazine.net/news/20261209-vevo-shut-down/)
+- [教室に空気清浄機を設置すると子どもの欠席が減ったという調査結果](https://gigazine.net/news/20261210-classroom-air-purifiers-fewer-absences-kids/)
+- [無料のLibreOfficeのダウンロード数と寄付数が過去最高を記録](https://gigazine.net/news/20261210-record-number-downloads-donations-libreoffice/)
+- [コダックがマイクロフィルムを再生産することを決定、デジタルだけでなくアナログ保存も使うハイブリッド戦略のため](https://gigazine.net/news/20261210-kodak-microfilm/)
+- [AIに「やってはいけないこと」を教えるための研究が逆に「悪事の教科書」になってしまっている可能性をAnthropicが指摘](https://gigazine.net/news/20261210-anthropic-pretraining-misalignment/)
+- [学生がClaude Fable 5.2を使いわずか5時間で新たな準惑星候補を特定](https://gigazine.net/news/20261210-ai-find-dwarf-planet/)
+- [2026年12月10日のヘッドラインニュース](https://gigazine.net/news/20261210-headline/)
 <!-- GIGAZINE-NEWS-END -->
