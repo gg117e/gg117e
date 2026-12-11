@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [教室に空気清浄機を設置すると子どもの欠席が減ったという調査結果](https://gigazine.net/news/20261210-classroom-air-purifiers-fewer-absences-kids/)
-- [無料のLibreOfficeのダウンロード数と寄付数が過去最高を記録](https://gigazine.net/news/20261210-record-number-downloads-donations-libreoffice/)
-- [コダックがマイクロフィルムを再生産することを決定、デジタルだけでなくアナログ保存も使うハイブリッド戦略のため](https://gigazine.net/news/20261210-kodak-microfilm/)
-- [AIに「やってはいけないこと」を教えるための研究が逆に「悪事の教科書」になってしまっている可能性をAnthropicが指摘](https://gigazine.net/news/20261210-anthropic-pretraining-misalignment/)
-- [学生がClaude Fable 5.2を使いわずか5時間で新たな準惑星候補を特定](https://gigazine.net/news/20261210-ai-find-dwarf-planet/)
-- [2026年12月10日のヘッドラインニュース](https://gigazine.net/news/20261210-headline/)
+- [Facebook代替を目指すSNS「Theta」が開始2日で2年先の目標を上回る登録者を獲得、デンマークの協同組合が「市民の手で運営」を目標にオープンソースで開発](https://gigazine.net/news/20261211-danish-sns-theta/)
+- [「史上最悪のレンタカー体験」をブロガーが告白](https://gigazine.net/news/20261211-worst-car-rental-ever/)
+- [2026年12月11日のヘッドラインニュース](https://gigazine.net/news/20261211-headline/)
+- [小型かつ高性能なエージェント対応AIモデル「ZAYA1.5-8B-Diffusion」が登場](https://gigazine.net/news/20261211-zaya1-5-8b-diffusion/)
+- [50万年前の人類も思い出の品として「お土産」を集めていた可能性](https://gigazine.net/news/20261211-early-humans-collect-keepsakes/)
+- [赤肉メロンの果実感はじける「三ツ矢芳醇メロンスパークリング」レビュー](https://gigazine.net/news/20261211-mitsuya-houjun-melon/)
 <!-- GIGAZINE-NEWS-END -->
