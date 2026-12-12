@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [Facebook代替を目指すSNS「Theta」が開始2日で2年先の目標を上回る登録者を獲得、デンマークの協同組合が「市民の手で運営」を目標にオープンソースで開発](https://gigazine.net/news/20261211-danish-sns-theta/)
-- [「史上最悪のレンタカー体験」をブロガーが告白](https://gigazine.net/news/20261211-worst-car-rental-ever/)
-- [2026年12月11日のヘッドラインニュース](https://gigazine.net/news/20261211-headline/)
-- [小型かつ高性能なエージェント対応AIモデル「ZAYA1.5-8B-Diffusion」が登場](https://gigazine.net/news/20261211-zaya1-5-8b-diffusion/)
-- [50万年前の人類も思い出の品として「お土産」を集めていた可能性](https://gigazine.net/news/20261211-early-humans-collect-keepsakes/)
-- [赤肉メロンの果実感はじける「三ツ矢芳醇メロンスパークリング」レビュー](https://gigazine.net/news/20261211-mitsuya-houjun-melon/)
+- [3種類の主要プラグを搭載＆最大100Wの高出力に対応で海外でもコンパクトに複数の機器を同時充電できる「Anker Nano Universal Charger(4-in-1, 100W, Display)」レビュー](https://gigazine.net/news/20261212-anker-nano-universal-charger/)
+- [タスクフレーミングはClaude Codeの動作を変えるのか？](https://gigazine.net/news/20261212-claude-sabotages/)
+- [折りたたみ式iPhone「iPhone Duo」は画面の開き方に応じてUIがどう変化するのか？2画面マルチタスクや動画再生などを試してみた](https://gigazine.net/news/20261212-apple-iphone-duo-split-view/)
+- [OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント](https://gigazine.net/news/20261212-gpt-6-3-astra/)
+- [iOS版Firefoxがいまだに独自のブラウザエンジン「Gecko」を採用できない理由をMozillaが説明](https://gigazine.net/news/20261212firefox-on-ios/)
+- [無料で日本語の文章をAIコーディングエージェントに執筆意図と文機能つきで一文ずつ執筆・レビューさせるスキルと閲覧アプリ「tsuzuri」](https://gigazine.net/news/20261212-tsuzuri/)
 <!-- GIGAZINE-NEWS-END -->
