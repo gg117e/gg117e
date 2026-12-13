@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [3種類の主要プラグを搭載＆最大100Wの高出力に対応で海外でもコンパクトに複数の機器を同時充電できる「Anker Nano Universal Charger(4-in-1, 100W, Display)」レビュー](https://gigazine.net/news/20261212-anker-nano-universal-charger/)
-- [タスクフレーミングはClaude Codeの動作を変えるのか？](https://gigazine.net/news/20261212-claude-sabotages/)
-- [折りたたみ式iPhone「iPhone Duo」は画面の開き方に応じてUIがどう変化するのか？2画面マルチタスクや動画再生などを試してみた](https://gigazine.net/news/20261212-apple-iphone-duo-split-view/)
-- [OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント](https://gigazine.net/news/20261212-gpt-6-3-astra/)
-- [iOS版Firefoxがいまだに独自のブラウザエンジン「Gecko」を採用できない理由をMozillaが説明](https://gigazine.net/news/20261212firefox-on-ios/)
-- [無料で日本語の文章をAIコーディングエージェントに執筆意図と文機能つきで一文ずつ執筆・レビューさせるスキルと閲覧アプリ「tsuzuri」](https://gigazine.net/news/20261212-tsuzuri/)
+- [変形するにつれて硬化し続けるチタン合金を3Dプリンターで作製することに成功](https://gigazine.net/news/20261213-3d-print-titanium-alloy/)
+- [前川恭子調教師がジーティーマイカで阪神JFを制しJRA女性調教師として初のGⅠ制覇を達成](https://gigazine.net/news/20261213-kyoko-maekawa-wins-hanshin-jf/)
+- [Googleが「中国AI企業へのデータ提供疑惑」のデータラベリングスタートアップ・Mercorとの業務提携を一時停止](https://gigazine.net/news/20261213-google-paused-work-with-mercor/)
+- [無料でMicrosoft Exchangeの代替として使えるメールサーバー「Stalwart」、IMAP・JMAP・SMTP・CalDAV・CardDAV・WebDAVに対応しセルフホスト可能](https://gigazine.net/news/20261213-stalwart/)
+- [「自転車に乗って移動する人は認知症になる可能性が低い」という研究結果](https://gigazine.net/news/20261213-cycling-linked-lower-risk-dementia/)
+- [パートナーの体臭を好む人は性的な満足度も高い](https://gigazine.net/news/20261213-body-odor-sexual-intimacy/)
 <!-- GIGAZINE-NEWS-END -->
