@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [変形するにつれて硬化し続けるチタン合金を3Dプリンターで作製することに成功](https://gigazine.net/news/20261213-3d-print-titanium-alloy/)
-- [前川恭子調教師がジーティーマイカで阪神JFを制しJRA女性調教師として初のGⅠ制覇を達成](https://gigazine.net/news/20261213-kyoko-maekawa-wins-hanshin-jf/)
-- [Googleが「中国AI企業へのデータ提供疑惑」のデータラベリングスタートアップ・Mercorとの業務提携を一時停止](https://gigazine.net/news/20261213-google-paused-work-with-mercor/)
-- [無料でMicrosoft Exchangeの代替として使えるメールサーバー「Stalwart」、IMAP・JMAP・SMTP・CalDAV・CardDAV・WebDAVに対応しセルフホスト可能](https://gigazine.net/news/20261213-stalwart/)
-- [「自転車に乗って移動する人は認知症になる可能性が低い」という研究結果](https://gigazine.net/news/20261213-cycling-linked-lower-risk-dementia/)
-- [パートナーの体臭を好む人は性的な満足度も高い](https://gigazine.net/news/20261213-body-odor-sexual-intimacy/)
+- [AIは自分の推測に合う情報ばかりを検索する傾向があり推論レベルを高めると悪化するという調査結果](https://gigazine.net/news/20261214-ai-search-smuggling/)
+- [南極の氷が解けることで大地が年間最大5cmも隆起する理由が判明](https://gigazine.net/news/20261214-antarctica-melting-ice/)
+- [『エヴァ』に登場するNERVの発令所のような画面をウェブサイトに組み込める「Evangelion UI」](https://gigazine.net/news/20261214-evangelion-ui/)
+- [AIエージェントを悪用してマルウェアを実行させる攻撃が拡散中、わずか44分間で345件のGitHubリポジトリが改ざんされる](https://gigazine.net/news/20261214-ai-hulud/)
+- [2026年12月14日のヘッドラインニュース](https://gigazine.net/news/20261214-headline/)
+- [りんご風味で後味爽やかな「キリン 午後の紅茶 アップルティーソーダ」試飲レビュー](https://gigazine.net/news/20261214-gogotea-apple-tea-soda/)
 <!-- GIGAZINE-NEWS-END -->
