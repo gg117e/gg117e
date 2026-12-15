@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [AIは自分の推測に合う情報ばかりを検索する傾向があり推論レベルを高めると悪化するという調査結果](https://gigazine.net/news/20261214-ai-search-smuggling/)
-- [南極の氷が解けることで大地が年間最大5cmも隆起する理由が判明](https://gigazine.net/news/20261214-antarctica-melting-ice/)
-- [『エヴァ』に登場するNERVの発令所のような画面をウェブサイトに組み込める「Evangelion UI」](https://gigazine.net/news/20261214-evangelion-ui/)
-- [AIエージェントを悪用してマルウェアを実行させる攻撃が拡散中、わずか44分間で345件のGitHubリポジトリが改ざんされる](https://gigazine.net/news/20261214-ai-hulud/)
-- [2026年12月14日のヘッドラインニュース](https://gigazine.net/news/20261214-headline/)
-- [りんご風味で後味爽やかな「キリン 午後の紅茶 アップルティーソーダ」試飲レビュー](https://gigazine.net/news/20261214-gogotea-apple-tea-soda/)
+- [数十万粒の砂の動きや音までブラウザで再現できる物理シミュレーター「Sand」](https://gigazine.net/news/20261215-sand/)
+- [中国の半導体大手・SMIC創業メンバーが「TSMCの技術格差は5～6年に広がっている」と指摘しつつ「製造工程の地位は揺るがない」と言及](https://gigazine.net/news/20261215-smic-xie-zhifeng-talk-the-signal/)
+- [Armから削除要請を受けた個人サイトがコミュニティによる大きな反応のおかげで存続決定](https://gigazine.net/news/20261215-arm-architecture-website/)
+- [「GitHub Sponsors」にはまだバグがありオープンソース開発者に未払いの寄付金がある](https://gigazine.net/news/20261215-github-sponsors/)
+- [AIを使ってノンアルコール飲料を本物のお酒の味に近づける試み](https://gigazine.net/news/20261215-alcohol-free-drinks-ai-taste-like-real/)
+- [2026年12月15日のヘッドラインニュース](https://gigazine.net/news/20261215-headline/)
 <!-- GIGAZINE-NEWS-END -->
