@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [数十万粒の砂の動きや音までブラウザで再現できる物理シミュレーター「Sand」](https://gigazine.net/news/20261215-sand/)
-- [中国の半導体大手・SMIC創業メンバーが「TSMCの技術格差は5～6年に広がっている」と指摘しつつ「製造工程の地位は揺るがない」と言及](https://gigazine.net/news/20261215-smic-xie-zhifeng-talk-the-signal/)
-- [Armから削除要請を受けた個人サイトがコミュニティによる大きな反応のおかげで存続決定](https://gigazine.net/news/20261215-arm-architecture-website/)
-- [「GitHub Sponsors」にはまだバグがありオープンソース開発者に未払いの寄付金がある](https://gigazine.net/news/20261215-github-sponsors/)
-- [AIを使ってノンアルコール飲料を本物のお酒の味に近づける試み](https://gigazine.net/news/20261215-alcohol-free-drinks-ai-taste-like-real/)
-- [2026年12月15日のヘッドラインニュース](https://gigazine.net/news/20261215-headline/)
+- [自分の自動車を自動運転に変える「openpilot」がついにバージョン「1.0」へ到達、200万件の運転を観察し学習](https://gigazine.net/news/20261216-openpilot-1-0/)
+- [2026年12月16日のヘッドラインニュース](https://gigazine.net/news/20261216-headline/)
+- [OpenAIが「AIのもとで人間が主体的に意思決定し続けるために進歩の遅れも受け入れるべき」と提言](https://gigazine.net/news/20261216-openai-preserving-human-understanding/)
+- [OpenAIがAI規制のための新しい連邦機関の設立を議会や政府に提案](https://gigazine.net/news/20261216-openai-try-to-shape-ai-regulation-agencies/)
+- [iPhoneやiPadのアプリが他のアプリのデータを読み書き・改変できるiOSのゼロデイ脆弱性「hotd0g」が公開される](https://gigazine.net/news/20261216-hotd0g-ios/)
+- [イタリアンソーセージ風謎肉が入った「カップヌードル ドミノ・ピザ チリトマト」試食レビュー](https://gigazine.net/news/20261216-cupnoodle-dominos/)
 <!-- GIGAZINE-NEWS-END -->
