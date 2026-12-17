@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [自分の自動車を自動運転に変える「openpilot」がついにバージョン「1.0」へ到達、200万件の運転を観察し学習](https://gigazine.net/news/20261216-openpilot-1-0/)
-- [2026年12月16日のヘッドラインニュース](https://gigazine.net/news/20261216-headline/)
-- [OpenAIが「AIのもとで人間が主体的に意思決定し続けるために進歩の遅れも受け入れるべき」と提言](https://gigazine.net/news/20261216-openai-preserving-human-understanding/)
-- [OpenAIがAI規制のための新しい連邦機関の設立を議会や政府に提案](https://gigazine.net/news/20261216-openai-try-to-shape-ai-regulation-agencies/)
-- [iPhoneやiPadのアプリが他のアプリのデータを読み書き・改変できるiOSのゼロデイ脆弱性「hotd0g」が公開される](https://gigazine.net/news/20261216-hotd0g-ios/)
-- [イタリアンソーセージ風謎肉が入った「カップヌードル ドミノ・ピザ チリトマト」試食レビュー](https://gigazine.net/news/20261216-cupnoodle-dominos/)
+- [「果物不足」が塩分の摂り過ぎよりも早死にや健康寿命の損失につながっているとの調査結果](https://gigazine.net/news/20261217-not-eating-fruit-lost-healthy-life/)
+- [【期間限定最大77％オフ】動画の高画質化や背景透過に役立つDigiartyのAIツールを格安ゲット＆ハズレなしスロットを毎日回せるクリスマスキャンペーン開催中【Nintendo Switch 2当選チャンス有り】](https://gigazine.net/news/20261217-digiarty-christmas-ai-aiarty-videoproc/)
+- [大量のメディアコンテンツにリンクし著作権侵害が指摘されていたウェブサイト「Anna’s Archive」が閉鎖される](https://gigazine.net/news/20261217-annas-archive-end/)
+- [Apple Vision Proの在庫がほぼすべての店舗で尽きかけとの報道、従業員からは「すでに終わった製品」との声も](https://gigazine.net/news/20261217-apple-vision-pro-out-stock/)
+- [AIに指の動きからスマホのパスコードを推測させたところGPT-6.3 Astraが5回中4回成功、Claude Opus 5.5はタスクを拒否](https://gigazine.net/news/20261217-ai-can-guess-pin/)
+- [Googleが音声会話AI「Gemini Live 1」と「Gemini Live Duplex 1」をリリース、Duplexは全二重モデルで見たり聞いたりしながら自然に応答可能](https://gigazine.net/news/20261217-gemini-live-duplex-1/)
 <!-- GIGAZINE-NEWS-END -->
