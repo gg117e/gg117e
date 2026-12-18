@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [「果物不足」が塩分の摂り過ぎよりも早死にや健康寿命の損失につながっているとの調査結果](https://gigazine.net/news/20261217-not-eating-fruit-lost-healthy-life/)
-- [【期間限定最大77％オフ】動画の高画質化や背景透過に役立つDigiartyのAIツールを格安ゲット＆ハズレなしスロットを毎日回せるクリスマスキャンペーン開催中【Nintendo Switch 2当選チャンス有り】](https://gigazine.net/news/20261217-digiarty-christmas-ai-aiarty-videoproc/)
-- [大量のメディアコンテンツにリンクし著作権侵害が指摘されていたウェブサイト「Anna’s Archive」が閉鎖される](https://gigazine.net/news/20261217-annas-archive-end/)
-- [Apple Vision Proの在庫がほぼすべての店舗で尽きかけとの報道、従業員からは「すでに終わった製品」との声も](https://gigazine.net/news/20261217-apple-vision-pro-out-stock/)
-- [AIに指の動きからスマホのパスコードを推測させたところGPT-6.3 Astraが5回中4回成功、Claude Opus 5.5はタスクを拒否](https://gigazine.net/news/20261217-ai-can-guess-pin/)
-- [Googleが音声会話AI「Gemini Live 1」と「Gemini Live Duplex 1」をリリース、Duplexは全二重モデルで見たり聞いたりしながら自然に応答可能](https://gigazine.net/news/20261217-gemini-live-duplex-1/)
+- [2026年にハッキングで盗まれた仮想通貨は過去最高の約1兆4600億円に達し北朝鮮によるものが83％を占める](https://gigazine.net/news/20261218-north-korea-crypto-theft-2026/)
+- [Google検索で4ページ目以降を表示するにはログイン必須に](https://gigazine.net/news/20261218-google-search-need-log-in/)
+- [あらゆるアプリの文字入力を音声入力に対応させるClaudeの「クイックライト」が登場、Claudeを使って通訳できる機能も](https://gigazine.net/news/20261218-claude-quick-write/)
+- [Blueskyで書き間違えた投稿の編集が可能に＆編集履歴も確認可能に](https://gigazine.net/news/20261218-bluesky-edit/)
+- [Netflixが2030年と2034年のFIFAワールドカップのアメリカでの独占放送権を獲得](https://gigazine.net/news/20261218-fifa-world-cup-netflix-2030-2034/)
+- [AnthropicによるABC予想などの証明コードの難読化は「反科学的」だとして数学者が抗議の署名活動を開始](https://gigazine.net/news/20261218-anthropic-math-proof-petition/)
 <!-- GIGAZINE-NEWS-END -->
