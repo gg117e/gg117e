@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [2026年にハッキングで盗まれた仮想通貨は過去最高の約1兆4600億円に達し北朝鮮によるものが83％を占める](https://gigazine.net/news/20261218-north-korea-crypto-theft-2026/)
-- [Google検索で4ページ目以降を表示するにはログイン必須に](https://gigazine.net/news/20261218-google-search-need-log-in/)
-- [あらゆるアプリの文字入力を音声入力に対応させるClaudeの「クイックライト」が登場、Claudeを使って通訳できる機能も](https://gigazine.net/news/20261218-claude-quick-write/)
-- [Blueskyで書き間違えた投稿の編集が可能に＆編集履歴も確認可能に](https://gigazine.net/news/20261218-bluesky-edit/)
-- [Netflixが2030年と2034年のFIFAワールドカップのアメリカでの独占放送権を獲得](https://gigazine.net/news/20261218-fifa-world-cup-netflix-2030-2034/)
-- [AnthropicによるABC予想などの証明コードの難読化は「反科学的」だとして数学者が抗議の署名活動を開始](https://gigazine.net/news/20261218-anthropic-math-proof-petition/)
+- [ティム・オライリー「シリコンバレーに何が起こったのか？価値創造から価値抽出へ」](https://gigazine.net/news/20261219-what-happened-to-silicon-valley/)
+- [メディアが自殺の報道方法を変えるだけで自殺念慮を軽減できるという研究結果](https://gigazine.net/news/20261219-media-reducing-suicidal/)
+- [2027年冬開始の新作アニメ一覧](https://gigazine.net/news/20261219-anime-2027winter/)
+- [Firebase Local Emulator Suiteの高速な代替ツール「Firenook」、SDK・ポートはそのまま使えて公式計測では書き込み速度約40倍・メモリ使用量約10分の1](https://gigazine.net/news/20261218-firenook/)
+- [鴻海(Foxconn)がNDIVIA製半導体の香港・中国への横流しに関与した疑いで子会社の従業員全員を解雇](https://gigazine.net/news/20261218-hon-hai-dismiss-subsidiary-employees/)
+- [GoogleとBingのAI概要をブロックするブラウザ拡張機能「Just the Links」レビュー、電子フロンティア財団が作ったオープンソースの無料アドオン](https://gigazine.net/news/20261218-just-the-links/)
 <!-- GIGAZINE-NEWS-END -->
