@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [ティム・オライリー「シリコンバレーに何が起こったのか？価値創造から価値抽出へ」](https://gigazine.net/news/20261219-what-happened-to-silicon-valley/)
-- [メディアが自殺の報道方法を変えるだけで自殺念慮を軽減できるという研究結果](https://gigazine.net/news/20261219-media-reducing-suicidal/)
-- [2027年冬開始の新作アニメ一覧](https://gigazine.net/news/20261219-anime-2027winter/)
-- [Firebase Local Emulator Suiteの高速な代替ツール「Firenook」、SDK・ポートはそのまま使えて公式計測では書き込み速度約40倍・メモリ使用量約10分の1](https://gigazine.net/news/20261218-firenook/)
-- [鴻海(Foxconn)がNDIVIA製半導体の香港・中国への横流しに関与した疑いで子会社の従業員全員を解雇](https://gigazine.net/news/20261218-hon-hai-dismiss-subsidiary-employees/)
-- [GoogleとBingのAI概要をブロックするブラウザ拡張機能「Just the Links」レビュー、電子フロンティア財団が作ったオープンソースの無料アドオン](https://gigazine.net/news/20261218-just-the-links/)
+- [Amazonがドローン配送業者のZiplineと提携しAmazon Nowなどの配送サービスを強化](https://gigazine.net/news/20261220-amazon-zipline-sign-agreement-drone-delivery/)
+- [愛犬が欲しがるクリスマスプレゼントとは一体何か？](https://gigazine.net/news/20261220-gift-for-dog/)
+- [14.0型ノートPCで世界最軽量な「FMV Note U(UX-L3B)」のバッテリー駆動時間やベンチマークを計測してみた](https://gigazine.net/news/20261220-fmv-note-u-benchmark/)
+- [SANDISKのNAS用2.5インチSSD「NAS 600」の速度を測定してみた](https://gigazine.net/news/20261220-sandisk-ssd-nas-600/)
+- [無料でやることリストを管理できる「OpenTodo」、iOS・AndroidアプリやWindows・macOS・LinuxのPWAに対応しオフライン起動・複数ユーザー同期・セルフホスト可能](https://gigazine.net/news/20261219-opentodo/)
+- [独身の人は「恋愛にはお金がかかる」と考えているせいで独身のままでいるのかもしれない](https://gigazine.net/news/20261219-single-think-relationships-cost-money/)
 <!-- GIGAZINE-NEWS-END -->
