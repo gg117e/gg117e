@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [Amazonがドローン配送業者のZiplineと提携しAmazon Nowなどの配送サービスを強化](https://gigazine.net/news/20261220-amazon-zipline-sign-agreement-drone-delivery/)
-- [愛犬が欲しがるクリスマスプレゼントとは一体何か？](https://gigazine.net/news/20261220-gift-for-dog/)
-- [14.0型ノートPCで世界最軽量な「FMV Note U(UX-L3B)」のバッテリー駆動時間やベンチマークを計測してみた](https://gigazine.net/news/20261220-fmv-note-u-benchmark/)
-- [SANDISKのNAS用2.5インチSSD「NAS 600」の速度を測定してみた](https://gigazine.net/news/20261220-sandisk-ssd-nas-600/)
-- [無料でやることリストを管理できる「OpenTodo」、iOS・AndroidアプリやWindows・macOS・LinuxのPWAに対応しオフライン起動・複数ユーザー同期・セルフホスト可能](https://gigazine.net/news/20261219-opentodo/)
-- [独身の人は「恋愛にはお金がかかる」と考えているせいで独身のままでいるのかもしれない](https://gigazine.net/news/20261219-single-think-relationships-cost-money/)
+- [Googleの高速＆高効率モデル「Gemini Helium」が登場、安価で高性能](https://gigazine.net/news/20261221-gemini-helium/)
+- [日本語文字起こしAI「Haas-ja-v1.5」が登場、認識精度が向上しリアルタイム文字起こしや特定話者の音声認識にも対応](https://gigazine.net/news/20261221-haas-ja-v1-5-asr/)
+- [Anthropicが「AIを使ったAI開発」を制限へ、次期Claude Opusで事前学習に関する研究をブロック](https://gigazine.net/news/20261221-anthropic-expand-safeguards/)
+- [ウェブページに日本語音声読み上げ機能を追加できる小型音声合成モデル「chibi-tts」が登場、3.1MBの極小モデルで高品質な日本語読み上げが可能](https://gigazine.net/news/20261221-chibi-tts/)
+- [アメリカのTP-Linkが社名を「Arqorem」に変更、中国法人との違いを明確化へ](https://gigazine.net/news/20261221-tp-link-arqorem/)
+- [AIによる問題解決には落とし穴がある、50年以上にわたる研究が示す「問題を見つけること」の重要性](https://gigazine.net/news/20261221-problem-finding/)
 <!-- GIGAZINE-NEWS-END -->
