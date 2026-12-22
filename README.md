@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [Googleの高速＆高効率モデル「Gemini Helium」が登場、安価で高性能](https://gigazine.net/news/20261221-gemini-helium/)
-- [日本語文字起こしAI「Haas-ja-v1.5」が登場、認識精度が向上しリアルタイム文字起こしや特定話者の音声認識にも対応](https://gigazine.net/news/20261221-haas-ja-v1-5-asr/)
-- [Anthropicが「AIを使ったAI開発」を制限へ、次期Claude Opusで事前学習に関する研究をブロック](https://gigazine.net/news/20261221-anthropic-expand-safeguards/)
-- [ウェブページに日本語音声読み上げ機能を追加できる小型音声合成モデル「chibi-tts」が登場、3.1MBの極小モデルで高品質な日本語読み上げが可能](https://gigazine.net/news/20261221-chibi-tts/)
-- [アメリカのTP-Linkが社名を「Arqorem」に変更、中国法人との違いを明確化へ](https://gigazine.net/news/20261221-tp-link-arqorem/)
-- [AIによる問題解決には落とし穴がある、50年以上にわたる研究が示す「問題を見つけること」の重要性](https://gigazine.net/news/20261221-problem-finding/)
+- [ChatGPTやClaudeで作成した資料のバラバラなデザインをサクッと統一できる「StyleDocx」を使ってみた、117種類のデザインパーツと豊富なテーマでHTMLやCSSの知識なしに編集可能](https://gigazine.net/news/20261222-styledocx/)
+- [イーロン・マスクが「Xは投稿の質だけが重要であるべき」と主張してPV数やいいね数など全指標の非表示化を示唆](https://gigazine.net/news/20261222-x-engagement-score-hiding/)
+- [中国製AI「Kimi K3.2 Flash」が登場、コスパ重視モデルながらKimi K3.1 Proと同等の性能を発揮し近日中にオープンウェイトモデルとしても公開予定](https://gigazine.net/news/20261222-kimi-k3-2-flash/)
+- [Appleが日本でサードパーティー製スマートウォッチからiPhoneのメッセージ通知に直接返信できる機能を2027年に開放予定](https://gigazine.net/news/20261222-apple-iphone-smart-watch-japan/)
+- [Googleが「AI検索により元記事のクリック数が大幅に減少」したことを認める記事を削除、理由は編集上のミス](https://gigazine.net/news/20261222-google-blames-editorial-lapse-deleted-blog-ai-search-traffic-declines/)
+- [国産AIモデル「edama-petit-0.1」が無償公開される、日本でフルスクラッチ開発されたモデルでGGUF公開済みなので手軽に試せる](https://gigazine.net/news/20261222-third-intelligence-edama-petit/)
 <!-- GIGAZINE-NEWS-END -->
