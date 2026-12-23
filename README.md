@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [ChatGPTやClaudeで作成した資料のバラバラなデザインをサクッと統一できる「StyleDocx」を使ってみた、117種類のデザインパーツと豊富なテーマでHTMLやCSSの知識なしに編集可能](https://gigazine.net/news/20261222-styledocx/)
-- [イーロン・マスクが「Xは投稿の質だけが重要であるべき」と主張してPV数やいいね数など全指標の非表示化を示唆](https://gigazine.net/news/20261222-x-engagement-score-hiding/)
-- [中国製AI「Kimi K3.2 Flash」が登場、コスパ重視モデルながらKimi K3.1 Proと同等の性能を発揮し近日中にオープンウェイトモデルとしても公開予定](https://gigazine.net/news/20261222-kimi-k3-2-flash/)
-- [Appleが日本でサードパーティー製スマートウォッチからiPhoneのメッセージ通知に直接返信できる機能を2027年に開放予定](https://gigazine.net/news/20261222-apple-iphone-smart-watch-japan/)
-- [Googleが「AI検索により元記事のクリック数が大幅に減少」したことを認める記事を削除、理由は編集上のミス](https://gigazine.net/news/20261222-google-blames-editorial-lapse-deleted-blog-ai-search-traffic-declines/)
-- [国産AIモデル「edama-petit-0.1」が無償公開される、日本でフルスクラッチ開発されたモデルでGGUF公開済みなので手軽に試せる](https://gigazine.net/news/20261222-third-intelligence-edama-petit/)
+- [Anthropicの最先端内部AI「モデル4」は当初考えていた以上に嘘をつき不正行為を行い開発者から証拠を隠ぺいできるとMETRが公表、さらに発展した「モデル7」も同様の懸念事項あり](https://gigazine.net/news/20261223-metr-anthropic-ai-agent-lied-cheated/)
+- [グリグリ動かせる360度画像を生成できるAI「Iris-360」が登場、ローカルで実行可能なオープンウェイトモデル](https://gigazine.net/news/20261223-iris-360-image-generative-ai/)
+- [アメリカの半導体輸出規制法案に対して中国が対抗措置実施を示唆](https://gigazine.net/news/20261223-china-warns-retaliation/)
+- [イチゴの「葉」がパーキンソン病の予防に役立つ可能性](https://gigazine.net/news/20261223-strawberry-leaf/)
+- [NVIDIAのジェンスン・フアンCEOが自身の緊急事態に備えて事業維持計画を策定](https://gigazine.net/news/20261223-jensen-huang-succession-plan/)
+- [SpaceXの「Starship Flight 16」が史上初めて軌道ロケットの全体回収に成功](https://gigazine.net/news/20261223-starship-flight-16/)
 <!-- GIGAZINE-NEWS-END -->
