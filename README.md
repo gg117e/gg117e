@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [Anthropicの最先端内部AI「モデル4」は当初考えていた以上に嘘をつき不正行為を行い開発者から証拠を隠ぺいできるとMETRが公表、さらに発展した「モデル7」も同様の懸念事項あり](https://gigazine.net/news/20261223-metr-anthropic-ai-agent-lied-cheated/)
-- [グリグリ動かせる360度画像を生成できるAI「Iris-360」が登場、ローカルで実行可能なオープンウェイトモデル](https://gigazine.net/news/20261223-iris-360-image-generative-ai/)
-- [アメリカの半導体輸出規制法案に対して中国が対抗措置実施を示唆](https://gigazine.net/news/20261223-china-warns-retaliation/)
-- [イチゴの「葉」がパーキンソン病の予防に役立つ可能性](https://gigazine.net/news/20261223-strawberry-leaf/)
-- [NVIDIAのジェンスン・フアンCEOが自身の緊急事態に備えて事業維持計画を策定](https://gigazine.net/news/20261223-jensen-huang-succession-plan/)
-- [SpaceXの「Starship Flight 16」が史上初めて軌道ロケットの全体回収に成功](https://gigazine.net/news/20261223-starship-flight-16/)
+- [DAZNが赤字続きで身売りなどを検討中](https://gigazine.net/news/20261224-sports-streamer-dazn-explores-sale/)
+- [GIGAZINE冬のプレゼント大放出企画「アンケートに答えて全部持っていってください！」](https://gigazine.net/news/20261224-present-winter-2026/)
+- [「お酒を飲んで体を温める」ことに意味はあるのか？](https://gigazine.net/news/20261224-drinking-alcohol-why-feeling-warmer/)
+- [テスラがCybercabを初めて個人顧客に納車、Cybercabは購入者の自宅まで自動運転で到着](https://gigazine.net/news/20261224-first-cybercab/)
+- [ホロライブの人気VTuber「一伊那尓栖」がPC画面に登場し録り下ろしボイスをしゃべる「Desktop Mate」新DLCを使ってみた、日本語と英語のボイスを切り替え可能](https://gigazine.net/news/20261224-desktop-mate-ninomae-inanis-dlc/)
+- [音声指示でMacを自動操作できるAIツール「Hover」が登場、人間の代わりにマウス操作や文字入力を実行可能](https://gigazine.net/news/20261224-hover-holo-4-pc-using/)
 <!-- GIGAZINE-NEWS-END -->
