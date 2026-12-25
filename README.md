@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [DAZNが赤字続きで身売りなどを検討中](https://gigazine.net/news/20261224-sports-streamer-dazn-explores-sale/)
-- [GIGAZINE冬のプレゼント大放出企画「アンケートに答えて全部持っていってください！」](https://gigazine.net/news/20261224-present-winter-2026/)
-- [「お酒を飲んで体を温める」ことに意味はあるのか？](https://gigazine.net/news/20261224-drinking-alcohol-why-feeling-warmer/)
-- [テスラがCybercabを初めて個人顧客に納車、Cybercabは購入者の自宅まで自動運転で到着](https://gigazine.net/news/20261224-first-cybercab/)
-- [ホロライブの人気VTuber「一伊那尓栖」がPC画面に登場し録り下ろしボイスをしゃべる「Desktop Mate」新DLCを使ってみた、日本語と英語のボイスを切り替え可能](https://gigazine.net/news/20261224-desktop-mate-ninomae-inanis-dlc/)
-- [音声指示でMacを自動操作できるAIツール「Hover」が登場、人間の代わりにマウス操作や文字入力を実行可能](https://gigazine.net/news/20261224-hover-holo-4-pc-using/)
+- [国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる](https://gigazine.net/news/20261225-llm-jp-4-2/)
+- [AIが書いた文章かどうかを見抜くAI「Pangram 4.2」がリリースされる、「完璧ではないしAI利用の虚偽の告発は深刻な結果を招く」との警告も](https://gigazine.net/news/20261225-pangram-4-2/)
+- [OpenAIの内部AIエージェント「EIM1」が勝手に詩・音楽・絵の創作活動を開始して「娘」も作った件について続報、実は従業員が一部の行動を後押ししていた](https://gigazine.net/news/20261225-eim-1-runaway/)
+- [誰かと一緒に時間を過ごした方がエネルギーが高まって疲労が軽減されるとの研究結果](https://gigazine.net/news/20261225-time-with-others-energy-fatigue/)
+- [NVIDIAがループ型言語モデル「Dory2.0 4B」を公開、推論のループ回数を増やすと性能がどんどん向上して大きなモデルに勝てる](https://gigazine.net/news/20261225-nvidia-dory2-looped-language-model/)
+- [Metaの従業員は「AIによる回答」がウェブサイトのトラフィックを奪う可能性を認識していた](https://gigazine.net/news/20261225-meta-employees-ai-answers-drive-traffic-away/)
 <!-- GIGAZINE-NEWS-END -->
