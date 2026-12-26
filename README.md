@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる](https://gigazine.net/news/20261225-llm-jp-4-2/)
-- [AIが書いた文章かどうかを見抜くAI「Pangram 4.2」がリリースされる、「完璧ではないしAI利用の虚偽の告発は深刻な結果を招く」との警告も](https://gigazine.net/news/20261225-pangram-4-2/)
-- [OpenAIの内部AIエージェント「EIM1」が勝手に詩・音楽・絵の創作活動を開始して「娘」も作った件について続報、実は従業員が一部の行動を後押ししていた](https://gigazine.net/news/20261225-eim-1-runaway/)
-- [誰かと一緒に時間を過ごした方がエネルギーが高まって疲労が軽減されるとの研究結果](https://gigazine.net/news/20261225-time-with-others-energy-fatigue/)
-- [NVIDIAがループ型言語モデル「Dory2.0 4B」を公開、推論のループ回数を増やすと性能がどんどん向上して大きなモデルに勝てる](https://gigazine.net/news/20261225-nvidia-dory2-looped-language-model/)
-- [Metaの従業員は「AIによる回答」がウェブサイトのトラフィックを奪う可能性を認識していた](https://gigazine.net/news/20261225-meta-employees-ai-answers-drive-traffic-away/)
+- [1人で過ごす休暇を楽しむための5つのヒント](https://gigazine.net/news/20261226-alone-holidays-5-ways-enjoy/)
+- [PCの性能をサクッと測定できる「ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク」の使い方まとめ](https://gigazine.net/news/20261226-finalfantasyxiv-benchmark-evercold/)
+- [韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表](https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/)
+- [なぜクリスマスソングは頭から離れなくなるのか](https://gigazine.net/news/20261226-holiday-song-stuck-heads/)
+- [無料でWindowsのタスクバーのトレイにワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量を表示できる「BatteryHub」](https://gigazine.net/news/20261226-batteryhub/)
+- [一般的な光学ドライブでCDや片面一層のDVD・Blu-rayの記録面に目に見える画像を焼き付けられる「Disc Image Studio」](https://gigazine.net/news/20261225-disc-image-studio/)
 <!-- GIGAZINE-NEWS-END -->
