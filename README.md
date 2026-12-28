@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [気が合わない家族や親戚との集まりで「うまく会話するコツ」を専門家が解説](https://gigazine.net/news/20261227-holiday-togethers-family-talk/)
-- [【年末年始セール50％オフ】2026年にAmazon・Apple Books・Google Playブックスで特に人気だったGIGAZINE書籍が年末年始期間中半額で手に入るセール開催中！【2026年1月4日(月)まで】](https://gigazine.net/news/20261227-ebook-year-end-sale/)
-- [拭くだけでメガネがくもらない「幸せなくもらないメガネふき」の効果を検証してみた](https://gigazine.net/news/20261227-shiawase-glasses-cross/)
-- [子どもがサンタクロースの正体を他の子どもに話したらどうなるのか？](https://gigazine.net/news/20261227-santa-claus-truth/)
-- [ついに始まったGIGAZINE冬のプレゼント企画への応募ドシドシお待ちしています！2026年度11月分のGIGAZINEのアクセス解析結果はこんな感じ](https://gigazine.net/news/20261227-access/)
-- [APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」](https://gigazine.net/news/20261226-pomerado/)
+- [トランプ大統領が輸出規制近代化法案の成立を容認、ただし「見当違いで悪質・危険」と批判し署名はせず](https://gigazine.net/news/20261228-export-control-bill-without-president-signature/)
+- [広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能](https://gigazine.net/news/20261228-adguard-vpn-windows-mac/)
+- [GoogleのGemini CarbonとNeonが暗号技術解読に利用されるのを防ぐための保護策を導入へ、ポリシーで明示的に禁止](https://gigazine.net/news/20261228-google-cryptanalysis-safeguards-gemini/)
+- [2027年に起こる「AIに関する4つのトレンド」を専門家が予想](https://gigazine.net/news/20261228-ai-2027-trends/)
+- [わずか4.1MBのPNG画像の拡張子を「.html」に変更するとLinuxが起動してDOOMまで遊べる「Dope OS」](https://gigazine.net/news/20261228-dope-os-linux-doom-png/)
+- [クリスマスから年末年始にかけて飲酒量と二日酔いが急増して睡眠の質や思考力にも悪影響が及ぶ](https://gigazine.net/news/20261228-rise-drinking-alcohol-holiday-season/)
 <!-- GIGAZINE-NEWS-END -->
