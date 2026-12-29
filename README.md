@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [トランプ大統領が輸出規制近代化法案の成立を容認、ただし「見当違いで悪質・危険」と批判し署名はせず](https://gigazine.net/news/20261228-export-control-bill-without-president-signature/)
-- [広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能](https://gigazine.net/news/20261228-adguard-vpn-windows-mac/)
-- [GoogleのGemini CarbonとNeonが暗号技術解読に利用されるのを防ぐための保護策を導入へ、ポリシーで明示的に禁止](https://gigazine.net/news/20261228-google-cryptanalysis-safeguards-gemini/)
-- [2027年に起こる「AIに関する4つのトレンド」を専門家が予想](https://gigazine.net/news/20261228-ai-2027-trends/)
-- [わずか4.1MBのPNG画像の拡張子を「.html」に変更するとLinuxが起動してDOOMまで遊べる「Dope OS」](https://gigazine.net/news/20261228-dope-os-linux-doom-png/)
-- [クリスマスから年末年始にかけて飲酒量と二日酔いが急増して睡眠の質や思考力にも悪影響が及ぶ](https://gigazine.net/news/20261228-rise-drinking-alcohol-holiday-season/)
+- [氷はなぜあんなに滑りやすいのか？](https://gigazine.net/news/20261229-why-ice-is-so-slippery/)
+- [みんなはメールをどんなアプリやクライアントで確認してる？年齢や使用するスマホで違いはあるのか調べてみた](https://gigazine.net/news/20261229-gigazine-pc-smartphone-mail-client/)
+- [「サメ」に関する4つのウソ・ホント](https://gigazine.net/news/20261229-shark-myths/)
+- [AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big-arrow-on-the-screen」](https://gigazine.net/news/20261228-big-arrow-on-the-screen/)
+- [AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢](https://gigazine.net/news/20261228-amazon-instinct/)
+- [Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告](https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/)
 <!-- GIGAZINE-NEWS-END -->
