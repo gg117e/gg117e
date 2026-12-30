@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [氷はなぜあんなに滑りやすいのか？](https://gigazine.net/news/20261229-why-ice-is-so-slippery/)
-- [みんなはメールをどんなアプリやクライアントで確認してる？年齢や使用するスマホで違いはあるのか調べてみた](https://gigazine.net/news/20261229-gigazine-pc-smartphone-mail-client/)
-- [「サメ」に関する4つのウソ・ホント](https://gigazine.net/news/20261229-shark-myths/)
-- [AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big-arrow-on-the-screen」](https://gigazine.net/news/20261228-big-arrow-on-the-screen/)
-- [AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢](https://gigazine.net/news/20261228-amazon-instinct/)
-- [Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告](https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/)
+- [ウォーキングを一度にまとめて行う場合と細かく分割する場合で血糖値への影響が変わる](https://gigazine.net/news/20261230-several-short-walks-blood-sugar/)
+- [一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声](https://gigazine.net/news/20261230-trace-act-open-ai-models/)
+- [「世界で最も美しい顔ベスト100(2026年版)」画像全まとめ](https://gigazine.net/news/20261230-most-beautiful-faces-2026/)
+- [AIに写真を見せるだけで患者の死亡リスクを予測できるとの研究結果](https://gigazine.net/news/20261230-ai-predict-risk-of-death/)
+- [「Leanで証明済み」というラベルが重大な不備を隠蔽、AnthropicによるClaude執筆の暗号学ノート222件のレビュー内で誇張された主張の最悪な事例10件が明らかに](https://gigazine.net/news/20261230-anthropic-crypto-dump/)
+- [無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応](https://gigazine.net/news/20261229-openbot/)
 <!-- GIGAZINE-NEWS-END -->
