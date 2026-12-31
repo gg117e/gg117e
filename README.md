@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [ウォーキングを一度にまとめて行う場合と細かく分割する場合で血糖値への影響が変わる](https://gigazine.net/news/20261230-several-short-walks-blood-sugar/)
-- [一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声](https://gigazine.net/news/20261230-trace-act-open-ai-models/)
-- [「世界で最も美しい顔ベスト100(2026年版)」画像全まとめ](https://gigazine.net/news/20261230-most-beautiful-faces-2026/)
-- [AIに写真を見せるだけで患者の死亡リスクを予測できるとの研究結果](https://gigazine.net/news/20261230-ai-predict-risk-of-death/)
-- [「Leanで証明済み」というラベルが重大な不備を隠蔽、AnthropicによるClaude執筆の暗号学ノート222件のレビュー内で誇張された主張の最悪な事例10件が明らかに](https://gigazine.net/news/20261230-anthropic-crypto-dump/)
-- [無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応](https://gigazine.net/news/20261229-openbot/)
+- [年末ジャンボ宝くじ(第1134回全国自治宝くじ)の当せん番号一覧](https://gigazine.net/news/20261231-jumbo-takarakuji-1134/)
+- [タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由](https://gigazine.net/news/20261231-alphafold-ai-mathematicians/)
+- [史上最高の小説100選・宇宙戦艦ヤマト制作陣インタビュー・「投資の神様」の必読書などAmazonで売上トップ100のGIGAZINE記事ランキング2026年版まとめ](https://gigazine.net/news/20261231-gigazine-kindle-ranking-2026/)
+- [iPhoneと同等の薄さでMagSafe対応なので背面にピタッと磁石でくっつく5000mAhの半固体モバイルバッテリー「SMARTCOBY SLIMⅡ Wireless2.0 SS5K」を使ってみた](https://gigazine.net/news/20261231-cio-smartcoby-slim-ii-wireless-2-ss5k/)
+- [泥を体に塗ってカモフラージュする新種のクモが日本の妖怪にちなんで「泥田坊」と名付けられる](https://gigazine.net/news/20261231-cryptothele-dorotabo-spider/)
+- [月と地球を結ぶSpaceXの月通信ネットワーク「LunarLink」計画](https://gigazine.net/news/20261230-spacex-lunarlink/)
 <!-- GIGAZINE-NEWS-END -->
