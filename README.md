@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [年末ジャンボ宝くじ(第1134回全国自治宝くじ)の当せん番号一覧](https://gigazine.net/news/20261231-jumbo-takarakuji-1134/)
-- [タンパク質の構造予測でAIに先を越された研究者が数学者に「抗っても意味がない」と語る理由](https://gigazine.net/news/20261231-alphafold-ai-mathematicians/)
-- [史上最高の小説100選・宇宙戦艦ヤマト制作陣インタビュー・「投資の神様」の必読書などAmazonで売上トップ100のGIGAZINE記事ランキング2026年版まとめ](https://gigazine.net/news/20261231-gigazine-kindle-ranking-2026/)
-- [iPhoneと同等の薄さでMagSafe対応なので背面にピタッと磁石でくっつく5000mAhの半固体モバイルバッテリー「SMARTCOBY SLIMⅡ Wireless2.0 SS5K」を使ってみた](https://gigazine.net/news/20261231-cio-smartcoby-slim-ii-wireless-2-ss5k/)
-- [泥を体に塗ってカモフラージュする新種のクモが日本の妖怪にちなんで「泥田坊」と名付けられる](https://gigazine.net/news/20261231-cryptothele-dorotabo-spider/)
-- [月と地球を結ぶSpaceXの月通信ネットワーク「LunarLink」計画](https://gigazine.net/news/20261230-spacex-lunarlink/)
+- [宝くじに当せんしたら何にお金を使うのか？所得によって異なる当せん金の使い道が研究によって明らかに](https://gigazine.net/news/20270101-how-lottery-winners-spend-save-and-work/)
+- [あけましておめでとうございます、今年もGIGAZINEをよろしくです](https://gigazine.net/news/20270101-akeome-kotoyoro/)
+- [2026年発売のプレイすべきゲーム10選](https://gigazine.net/news/20270101-top-ten-games-2026/)
+- [なぜ薬は苦いのか？](https://gigazine.net/news/20270101-why-medicine-bitter/)
+- [Snapchatが未成年の安全を巡る訴訟で和解に合意、最大800億円を支払いへ](https://gigazine.net/news/20270101-snapchat-to-pay-in-social-media-settlement/)
+- [Apple Silicon M1～M6上でLinux/Windowsを動作させるオープンソースプラットフォーム「Aurora Silicon」](https://gigazine.net/news/20261231-linux-on-apple-silicon-m1-m6/)
 <!-- GIGAZINE-NEWS-END -->
