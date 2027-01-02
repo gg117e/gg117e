@@ -62,10 +62,10 @@
 ## Daily Recommend News
 
 <!-- GIGAZINE-NEWS-START -->
-- [宝くじに当せんしたら何にお金を使うのか？所得によって異なる当せん金の使い道が研究によって明らかに](https://gigazine.net/news/20270101-how-lottery-winners-spend-save-and-work/)
-- [あけましておめでとうございます、今年もGIGAZINEをよろしくです](https://gigazine.net/news/20270101-akeome-kotoyoro/)
-- [2026年発売のプレイすべきゲーム10選](https://gigazine.net/news/20270101-top-ten-games-2026/)
-- [なぜ薬は苦いのか？](https://gigazine.net/news/20270101-why-medicine-bitter/)
-- [Snapchatが未成年の安全を巡る訴訟で和解に合意、最大800億円を支払いへ](https://gigazine.net/news/20270101-snapchat-to-pay-in-social-media-settlement/)
-- [Apple Silicon M1～M6上でLinux/Windowsを動作させるオープンソースプラットフォーム「Aurora Silicon」](https://gigazine.net/news/20261231-linux-on-apple-silicon-m1-m6/)
+- [手のひらにすっぽり収まる卵型のマウスにシリコン製の殻をかぶせて着せ替えられるエレコムの「EGG MOUSE」レビュー](https://gigazine.net/news/20270102-elecom-egg-mouse/)
+- [子どもが「良かった」など短い言葉でしか話さないのはなぜか？どうすればもっと話すようになるのか？](https://gigazine.net/news/20270102-teen-one-word-answer/)
+- [世界石投げ選手権大会での不正行為スキャンダル](https://gigazine.net/news/20270101-stone-skimming-cheating-scandal/)
+- [「便通が良くなる」「コレステロール値や鉄分レベルを変化させる」などコーヒーが体に及ぼす意外な影響7選](https://gigazine.net/news/20270101-7-weirdest-things-coffee-does-body/)
+- [無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能](https://gigazine.net/news/20270101-9router/)
+- [「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好](https://gigazine.net/news/20270101-grok-5-beta/)
 <!-- GIGAZINE-NEWS-END -->
